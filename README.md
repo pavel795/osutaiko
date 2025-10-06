@@ -1,0 +1,2 @@
+# osutaiko
+Exam project
